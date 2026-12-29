@@ -8,7 +8,7 @@ permalink: /eliminar-datos/
 
 **Aplicación:** Zona Segura
 **Desarrollador:** Ivan Santiago Torres
-**Última actualización:** 13 de agosto de 2026
+**Última actualización:** 28 de diciembre de 2026
 
 **Español** · [English version](../delete-data/)
 
@@ -61,13 +61,23 @@ Con cualquiera de las tres opciones se elimina todo lo siguiente:
 
 ## Qué datos se conservan
 
-**Ninguno.** No guardamos historiales de ubicación, ni archivos, ni registros con datos personales
-después de la eliminación. No existe ningún periodo de retención adicional.
+**De tu sala, ninguno.** No guardamos historiales de ubicación, ni archivos, ni registros con datos
+personales después de la eliminación. No existe ningún periodo de retención adicional.
 
 La única salvedad es técnica y ajena a nosotros: nuestro proveedor de infraestructura
 (Google Firebase) puede mantener copias residuales en sus propios sistemas durante un periodo
 breve, como parte de sus procesos rutinarios de respaldo, hasta que se sobrescriben. No tenemos
 acceso a esas copias ni podemos consultarlas.
+
+### Lo que recogen los anuncios
+
+La app muestra anuncios de Google, que recoge por su cuenta el identificador de publicidad de tu
+teléfono, tu dirección IP, qué anuncios ves y datos de rendimiento. Nosotros no guardamos esos datos:
+los conserva Google el tiempo que indica su
+[política de privacidad](https://policies.google.com/privacy), y salir de la sala no los borra.
+
+Para eliminar el identificador de publicidad, abre los ajustes de tu teléfono y entra en
+**Privacidad → Anuncios → Eliminar ID de publicidad**.
 
 ## Datos que nunca salieron de tu teléfono
 

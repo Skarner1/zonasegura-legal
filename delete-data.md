@@ -8,7 +8,7 @@ permalink: /delete-data/
 
 **Application:** Zona Segura
 **Developer:** Ivan Santiago Torres
-**Last updated:** August 13, 2026
+**Last updated:** December 28, 2026
 
 [Versión en español](../eliminar-datos/) · **English**
 
@@ -61,13 +61,23 @@ All of the following is erased under any of the three options:
 
 ## What data is retained
 
-**None.** We keep no location history, no files, and no records containing personal data after
-deletion. There is no additional retention period.
+**From your room, none.** We keep no location history, no files, and no records containing personal
+data after deletion. There is no additional retention period.
 
 The only caveat is technical and outside our control: our infrastructure provider (Google
 Firebase) may hold residual copies in its own systems for a short period as part of its routine
 backup processes, until they are overwritten. We have no access to those copies and cannot query
 them.
+
+### What the ads collect
+
+The app shows ads from Google, which collects on its own your phone's advertising ID, your IP
+address, which ads you see, and performance data. We do not store that data: Google keeps it for as
+long as its [privacy policy](https://policies.google.com/privacy) states, and leaving the room does
+not delete it.
+
+To delete the advertising ID, open your phone's settings and go to
+**Privacy → Ads → Delete advertising ID**.
 
 ## Data that never left your phone
 
