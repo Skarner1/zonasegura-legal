@@ -6,8 +6,8 @@ permalink: /privacy/
 
 # Privacy Policy — Zona Segura
 
-**Last updated:** August 13, 2026
-**App version:** 2.3.1
+**Last updated:** December 28, 2026
+**App version:** 2.6.0
 
 [Versión en español](../) · **English** · [How to delete your data](../delete-data/)
 
@@ -22,7 +22,7 @@ For anything related to this policy or to your personal data, write to **[ivantr
 The app shares your live location with the people in your room so you can look out for each
 other. That requires your GPS location, and yes, we do store it while the room is active.
 Everything is deleted automatically after 24 hours, and we never ask for your email, your phone
-number, or your real name.
+number, or your real name. The app shows ads from Google, which receive nothing from your room.
 
 ## 3. What data we collect
 
@@ -49,20 +49,46 @@ This data **never** leaves your device and never reaches our servers:
 - Your language, colour theme, and the record that you accepted the terms.
 - Maps downloaded for offline use.
 
+### What the ads collect
+
+The app shows Google AdMob ads when you open it, when you come back to it, and when you create a
+room. While the room is active it shows none. Google's ads component collects, on its own:
+
+| Data | What it is used for |
+|---|---|
+| Your phone's **advertising ID** and other identifiers of the app | Choosing the ads and not always repeating the same one |
+| **IP address** | Working out your approximate area |
+| **Interactions** | When you open the app, which ads you see and whether you tap them, to measure them and prevent fraud |
+| **Performance** | Loading times and failures of the component itself |
+
+**We send it nothing from the first table**: not your GPS location, nor your nickname, your status,
+or your room.
+
+You decide about this data:
+
+- You can delete the advertising ID in your phone's settings, under Privacy → Ads. You will still
+  see ads, but not ones chosen for you.
+- In the European Union, the United Kingdom and Switzerland we ask for your permission before
+  showing any. If you say no, the ads you see will not be chosen for you. You can change your answer
+  at any time on the home screen, under "Ad privacy".
+
 ### What we do not collect
 
 We never ask for or store: email address, phone number, real name, ID document, contacts, photos,
-microphone, camera, or browsing history. There is no account registration. We do not use
-advertising or ad trackers, and we do not build commercial profiles about you.
+microphone, camera, or browsing history. There is no account registration, and we do not build
+commercial profiles about you.
 
 ## 4. How we use your data
 
-We use the data described above **solely** to operate the app: showing positions on your room's
-map, triggering alarms when someone leaves a safe zone, transmitting SOS signals, plotting routes,
-and showing nearby places.
+We use your room's data **solely** to operate the app: showing positions on your room's map,
+triggering alarms when someone leaves a safe zone, transmitting SOS signals, plotting routes, and
+showing nearby places.
 
-We do not sell your data. We do not pass it to advertisers, insurers, employers, or data brokers.
-We do not use it to train artificial intelligence models.
+We do not sell your data. We do not pass your room's data to advertisers, insurers, employers, or
+data brokers, and we do not use it to train artificial intelligence models.
+
+The data the ads collect is used by Google to choose and measure them. What they pay keeps the app
+running.
 
 ### Legal basis (if you are in the European Union or the United Kingdom)
 
@@ -70,6 +96,9 @@ We process your location on the basis of your **explicit consent** (GDPR Art. 6(
 give by accepting the initial notice and granting the system location permission. You can withdraw
 that consent at any time by leaving the room or revoking the permission in Android settings. The
 app will stop working, but there will be no other consequence.
+
+Data for ads is processed on the basis of the answer you give in the form that appears before the
+first one. Declining does not take any feature away from you.
 
 ## 5. Background location
 
@@ -96,12 +125,17 @@ are.
 
 | Provider | What it receives | What for |
 |---|---|---|
-| **Google (Firebase Authentication and Cloud Firestore)** | All the data listed in section 3 | Hosting the real-time database and generating the anonymous identifier |
+| **Google (Firebase Authentication and Cloud Firestore)** | The data in the first table of section 3 | Hosting the real-time database and generating the anonymous identifier |
 | **Mapbox** | Your coordinates when you plot a route or search for nearby places, and implicitly the map area you are viewing | Drawing the map, calculating routes, and finding nearby bars, shops, police and hospitals |
+| **Google (AdMob)** | What the ads collect (section 3) | Choosing, showing and measuring the ads |
 
-These providers process the data on our behalf and under their own privacy policies:
+Firebase and Mapbox process the data on our behalf and under their own privacy policies:
 [Google](https://policies.google.com/privacy) and [Mapbox](https://www.mapbox.com/legal/privacy).
-We do not authorise either of them to use your data for their own commercial purposes.
+We do not authorise either of them to use your room's data for their own commercial purposes.
+
+With ads, it is Google that decides how it uses what it collects, and it may share it with the
+companies that advertise. It explains this in
+[how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 Maps include data from [OpenStreetMap](https://www.openstreetmap.org/copyright), which receives no
 information about you.
@@ -124,6 +158,7 @@ approved by the European Commission.
 - **Every room is deleted automatically 24 hours after it is created**, along with all of its
   members' and zones' data. This is automatic and requires nothing from you.
 - A room's administrator can delete it sooner, erasing every member's data.
+- **What the ads collect** is kept by Google for as long as its privacy policy states.
 
 We keep no location history. There is no archive of where you have been: your previous location is
 overwritten by the new one.
